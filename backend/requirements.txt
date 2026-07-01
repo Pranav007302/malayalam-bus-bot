@@ -1,0 +1,40 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-multipart
+
+# Database
+sqlalchemy
+pymysql
+mysql-connector-python
+openpyxl
+
+# STT
+openai-whisper
+torch
+torchaudio
+librosa
+soundfile
+
+# Noise handling
+noisereduce
+silero-vad
+
+# NLP / DL
+transformers
+datasets
+scikit-learn
+
+# RAG / LLM
+google-generativeai
+
+# TTS
+gTTS
+
+# Utilities
+pandas
+numpy
+fuzzywuzzy
+python-Levenshtein
